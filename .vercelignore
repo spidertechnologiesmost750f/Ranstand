@@ -1,0 +1,7 @@
+server.js
+START-SERVER.bat
+data/
+uploads/
+.env
+.env.local
+*.bat
